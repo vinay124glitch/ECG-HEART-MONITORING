@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and agent files
+.agents/
+.claude/
+.vscode/
+.idea/
+
+# Environment files
+.env
+venv/
+env/
+ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
